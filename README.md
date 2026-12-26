@@ -1,14 +1,19 @@
 # Yamato
-[![rating](https://img.shields.io/amo/rating/yamato-blocker?label=Firefox)](https://addons.mozilla.org/en-US/firefox/addon/yamato-blocker/) 
-[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/gloview/blob/main/LICENSE) [![Matrix](https://img.shields.io/badge/Matrix-Join%20chat-green?logo=matrix&logoColor=white)](https://escape.feds.farm/#main:feds.farm) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
+
+[![rating](https://img.shields.io/amo/rating/yamato-blocker?label=Firefox)](https://addons.mozilla.org/en-US/firefox/addon/yamato-blocker/)
+[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/fedsfarm/yamato/blob/main/LICENSE) [![Donate](https://img.shields.io/badge/Donate-XMR%20%C2%B7%20BTC%20%C2%B7%20ETH-orange?logo=monero&logoColor=white&labelColor=555)](#donate)
 
 ![Demo](demo/demo.gif)
+
+**Project status**
+
+Semi-maintained, check [feds.farm](https://feds.farm/) for more details
 
 Prevents you from being unmotivated
 
 Version **2.3.0** · [Latest blog post](https://feds.farm/blog/posts/yamato2-2/)
 
-Homepage: [yamato.feds.farm](https://yamato.feds.farm) 
+Homepage: [yamato.feds.farm](https://yamato.feds.farm)
 
 [#stopciaporn](https://feds.farm)
 
@@ -65,16 +70,11 @@ settings. Administrator access is needed to install policies.
 
 Blocklists and media are bundled locally. Yamato does not send your browsing history to a server.
 
-## Questions, bugs, suggestions, chat
-
-Feel free to join our matrix room [#main:feds.farm](https://escape.feds.farm#main:feds.farm) 
-
-My DMs on matrix (prefered) [@root:feds.farm](https://escape.feds.farm#@root:feds.farm) or email [root@feds.farm](mailto:root@feds.farm)
+## Contributing
 
 Contributing? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 AI code is allowed if it's submitted and tested by a human.
-
 
 ## Credits:
 
@@ -98,11 +98,7 @@ AI code is allowed if it's submitted and tested by a human.
 
 - Blocklist: [Bon-Appetit/porn-domains](https://github.com/Bon-Appetit/porn-domains)
 
-- All backgrounds are from my bottomless directory, contact me if you're an author
-
-### Any issues?
-
-Contact [root@feds.farm](mailto:root@feds.farm)
+- All backgrounds are from my bottomless directory
 
 ## Donate
 
@@ -115,6 +111,6 @@ Contact [root@feds.farm](mailto:root@feds.farm)
 #### ETH (ERC-20):
 `0xBD636eBD3a6b9F046930101657459E90DA370e81`
 
----
+## Contact
 
-Email [root@feds.farm](mailto:root@feds.farm) or DM [@root:feds.farm](https://escape.feds.farm/#@root:feds.farm) on Matrix if you want your donation to be visible
+Check [feds.farm](https://feds.farm/)

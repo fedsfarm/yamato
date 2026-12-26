@@ -761,7 +761,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     linkRow.style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,0.05);';
     [
       ['Donate',      'https://feds.farm/#donate'],
-      ['Matrix chat', 'https://escape.feds.farm#main:feds.farm'],
       ['Rate',        'https://addons.mozilla.org/en-US/firefox/addon/yamato-blocker/'],
       ['Source code', 'https://github.com/fedsfarm/yamato']
     ].forEach(([label, url]) => {

@@ -27,9 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (button.textContent === 'Understood') {
         window.close();
       } else if (button.textContent === 'Donate') {
-        window.open('https://feds.farm/#donate', '_blank');
-      } else if (button.textContent === 'Matrix chat') {
-        window.open('https://escape.feds.farm#main:feds.farm', '_blank');
+        window.open('https://feds.farm/', '_blank');
       }
       else if (button.textContent === 'Rate') {
         window.open('https://addons.mozilla.org/en-US/firefox/addon/yamato-blocker/', '_blank');
